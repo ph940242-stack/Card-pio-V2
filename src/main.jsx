@@ -1,0 +1,13 @@
+// Importa primeiro: prepara o window.storage ligado ao Firebase
+// antes do App.jsx tentar usá-lo.
+import "./firebaseStorage.js";
+
+import React from "react";
+import ReactDOM from "react-dom/client";
+import App from "./App.jsx";
+
+ReactDOM.createRoot(document.getElementById("root")).render(
+  <React.StrictMode>
+    <App />
+  </React.StrictMode>
+);
